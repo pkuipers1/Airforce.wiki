@@ -1,5 +1,5 @@
 ### TagManager
-https://github.com/BNS-MarkUlrich/MarksMagicToolbox
+[Mark's Magic Toolbox](https://github.com/BNS-MarkUlrich/MarksMagicToolbox)
 
 An "expansion" on the already existing Tag system from Unity. Currently you can only have one tag on an object, this Tag Manager allows you to add as many per object as you'd like. Also including a Remove method and a HasTag check method.
 
