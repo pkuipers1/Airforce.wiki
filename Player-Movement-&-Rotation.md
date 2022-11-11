@@ -1,7 +1,7 @@
 ## Player Movement & Rotation
 The player is able to move. When the player is moving it rotates horizontally and vertically, because it's a plane.
 
-It is a flexible system. There are a lot of values that can impact it in diffrent ways. There is also a lot of use with Unity Events:
+It is a flexible system. There are a lot of values that can impact it in diffrent ways. There is also a lot of use of Unity Events:
 * When the plane starts to move
 * When the plane stops with moving
 * When the plane starts to rotate
